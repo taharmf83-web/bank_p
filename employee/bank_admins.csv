@@ -1,0 +1,4 @@
+admin_id,firstname,lastname,username,password,branch,access_level
+1,Sara,Thomson,sara_admin,pass123,NorthBranch,1
+2,Ali,Rezaei,ali_admin,bank432,SouthBranch,2
+3,Mina,Karimi,mina_admin,karimi789,CentralBranch,2
